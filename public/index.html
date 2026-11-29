@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07090d">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <title>RUNE — Dota 2 Meta Intelligence</title>
+  <meta name="description" content="Актуальная мета Dota 2: винрейты, пикрейты, сборки предметов, матчапы и порядок прокачки. Данные OpenDota.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <div class="ambient ambient--red" aria-hidden="true"></div>
+  <div class="ambient ambient--blue" aria-hidden="true"></div>
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#/" aria-label="RUNE — на главную">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M24 3 42 13.5v21L24 45 6 34.5v-21L24 3Z" stroke="currentColor" stroke-width="2"/>
+            <path d="M24 11.5 35.5 18v12L24 36.5 12.5 30V18L24 11.5Z" stroke="currentColor" stroke-width="1.4" opacity=".55"/>
+            <path d="M24 17v14M17 24h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="logo-copy">
+          <strong>RUNE</strong>
+          <small>DOTA 2 META</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#/" data-nav="meta">Мета</a>
+        <a href="#/heroes" data-nav="heroes">Герои</a>
+        <a href="#/about" data-nav="about">О данных</a>
+      </nav>
+
+      <label class="header-search" for="global-search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+        <input id="global-search" type="search" placeholder="Поиск героя…" autocomplete="off" spellcheck="false">
+        <kbd>/</kbd>
+      </label>
+
+      <div class="status-pill" id="data-status" title="Источник данных">
+        <span class="status-dot"></span>
+        <span class="status-text">Загрузка</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" class="container" aria-live="polite">
+    <div class="page-loader">
+      <div class="rune-loader" aria-hidden="true"></div>
+      <p>Собираем мету…</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-mark logo-mark--small" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none"><path d="M24 3 42 13.5v21L24 45 6 34.5v-21L24 3Z" stroke="currentColor" stroke-width="2"/><path d="M24 17v14M17 24h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </span>
+        <span>RUNE · Dota 2 meta intelligence</span>
+      </div>
+      <div class="footer-meta">
+        <span id="footer-updated">Данные: OpenDota</span>
+        <button class="link-button" type="button" data-refresh>Обновить данные</button>
+      </div>
+    </div>
+  </footer>
+
+  <div id="tooltip" class="tooltip" role="tooltip"></div>
+  <div id="toast" class="toast" role="status"></div>
+
+  <script src="/js/app.js" defer></script>
+</body>
+</html>
