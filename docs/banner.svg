@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="RUNE — Dota 2 Meta Intelligence">
+  <defs>
+    <radialGradient id="glowRed" cx="18%" cy="10%" r="70%">
+      <stop offset="0" stop-color="#ff4d4d" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#ff4d4d" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGold" cx="88%" cy="100%" r="65%">
+      <stop offset="0" stop-color="#f2b84b" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#f2b84b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff4d4d" stop-opacity=".8"/>
+      <stop offset=".55" stop-color="#f2b84b" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#f2b84b" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="hex" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff6a5e"/>
+      <stop offset="1" stop-color="#c22b3a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" fill="#07090d"/>
+  <rect width="1200" height="320" fill="url(#glowRed)"/>
+  <rect width="1200" height="320" fill="url(#glowGold)"/>
+
+  <g opacity=".5" stroke="#1b2433" stroke-width="1">
+    <path d="M0 80h1200M0 160h1200M0 240h1200"/>
+    <path d="M200 0v320M400 0v320M600 0v320M800 0v320M1000 0v320"/>
+  </g>
+
+  <g transform="translate(92 92)">
+    <path d="M68 0 131 36v72L68 144 5 108V36L68 0Z" fill="#0d121b" stroke="url(#hex)" stroke-width="4"/>
+    <path d="M68 34v76M30 72h76" stroke="#ff5a4d" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="68" cy="72" r="7" fill="#f2b84b"/>
+  </g>
+
+  <text x="270" y="158" fill="#f4f6fb" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="82" font-weight="800" letter-spacing="6">RUNE</text>
+  <text x="274" y="200" fill="#ff5a4d" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="7">DOTA 2 META INTELLIGENCE</text>
+  <text x="274" y="240" fill="#8b97ab" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="19">Винрейты · пикрейты · тир-лист · сборки · матчапы</text>
+
+  <g font-family="Segoe UI, Inter, Arial, sans-serif">
+    <g transform="translate(830 108)">
+      <rect width="270" height="52" rx="12" fill="#0d121b" stroke="#1e2838"/>
+      <text x="18" y="33" fill="#f2b84b" font-size="21" font-weight="700">127</text>
+      <text x="74" y="33" fill="#9aa6ba" font-size="15">героев в мете</text>
+    </g>
+    <g transform="translate(830 172)">
+      <rect width="270" height="52" rx="12" fill="#0d121b" stroke="#1e2838"/>
+      <text x="18" y="33" fill="#ff5a4d" font-size="21" font-weight="700">S A B C</text>
+      <text x="116" y="33" fill="#9aa6ba" font-size="15">тир-лист</text>
+    </g>
+    <g transform="translate(830 236)">
+      <rect width="270" height="52" rx="12" fill="#0d121b" stroke="#1e2838"/>
+      <text x="18" y="33" fill="#5ee0a0" font-size="17" font-weight="700">OpenDota</text>
+      <text x="126" y="33" fill="#9aa6ba" font-size="15">живые данные</text>
+    </g>
+  </g>
+
+  <rect x="92" y="272" width="1016" height="2" fill="url(#line)"/>
+</svg>
